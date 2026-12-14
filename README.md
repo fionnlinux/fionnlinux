@@ -2,7 +2,7 @@
 
 I'm learning Linux, networking, security and open source for the fun of it, and writing it all up at [fionnlinux.com](https://fionnlinux.com). Fedora KDE on the laptop, Bash and Rust on the go, and plenty of breaking things to see how they work.
 
-Background in electrical installation and eight years in manufacturing, where fault finding taught me to check one thing at a time.
+Background in electrical installation and eight years in manufacturing.
 
 ## Certifications
 
