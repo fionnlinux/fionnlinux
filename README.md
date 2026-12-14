@@ -1,8 +1,8 @@
 # Hi, I'm Ciarán from fionnlinux.com
 
-Working my way from manufacturing into IT, with Linux as the passion and cloud engineering as the long-term goal. Windows and Microsoft products are the foundation of most workplaces, so I'm building that side too, with a security-first mindset running through all of it.
+I'm learning Linux, networking, security and open source for the fun of it, and writing it all up at [fionnlinux.com](https://fionnlinux.com). Fedora KDE on the laptop, Bash and Rust on the go, and plenty of breaking things to see how they work.
 
-Background in electrical installation and eight years in manufacturing. Now working through CompTIA certifications while building a homelab and documenting everything in public.
+Background in electrical installation and eight years in manufacturing, where fault finding taught me to check one thing at a time.
 
 ## Certifications
 
@@ -10,33 +10,26 @@ Background in electrical installation and eight years in manufacturing. Now work
 |--------|--------------|
 | ✅ Complete | CompTIA ITF+ |
 | ✅ Complete | CompTIA A+ |
-| 🔄 In Progress | CompTIA Network+ (N10-009), retake planned |
+| 🔄 In progress | CompTIA Network+ (N10-009), retake planned |
+| 📋 Next | LPI Linux Essentials |
 | 📋 Planned | CompTIA Security+ |
-| 📋 Optional | MD-102 — Endpoint Administrator |
-| 📋 Planned | AZ-900 — Introduction to Cloud Infrastructure |
-| 📋 Planned | AZ-104 — Azure Administrator |
-| 📋 Planned | RHCSA EX200 (RHEL 10) |
+| 📋 Planned | Microsoft Azure Fundamentals (AZ-900) |
+| 📋 Planned | Microsoft Security, Compliance and Identity Fundamentals (SC-900) |
+| 📋 Planned | Red Hat RHCSA, then RHCE |
 
 ## What I Run
 
-- **Daily driver:** Fedora KDE
-- **Servers:** AlmaLinux
-- **Containers:** Podman (rootless)
-- **Learning:** Bash, Python, Windows and Microsoft administration, Linux administration
+- **Laptop:** Fedora KDE, with Windows 11 on its own SSD
+- **Self-hosted:** AdGuard Home and Ollama in rootless Podman, and a Tibia server for my kids in Docker
+- **Learning:** Bash and Rust
 
-## What I'm Building
+## Projects
 
-- 🌐 [fionnlinux.com](https://fionnlinux.com) — study notes and a public learning journal
-- 🔧 [dotfiles](https://github.com/fionnlinux/dotfiles) — my Vim, Bash and Git setup for Fedora and AlmaLinux
-- 🐍 [python-projects](https://github.com/fionnlinux/python-projects) — learning Python, building toward scripting and automation
-- 🔨 [bash-toolkit](https://github.com/fionnlinux/bash-toolkit) — Bash scripts for Linux administration and automation
-- 🏠 [homelab-services](https://github.com/fionnlinux/homelab-services) — rootless Podman Quadlets managed by systemd, including AdGuard Home and Ollama
-
-## Homelab
-
-- Self-hosted services as rootless Podman Quadlets, including AdGuard Home
-- Uptime Kuma on an AlmaLinux VM (planned)
-- Ansible next, starting with my kids' computers
+- 🌐 [fionnlinux.com](https://github.com/fionnlinux/fionnlinux.com) — my personal tech blog, built with Hugo and Blowfish
+- 🔧 [dotfiles](https://github.com/fionnlinux/dotfiles) — my Vim, Bash and Git setup for Fedora
+- 🐍 [python-projects](https://github.com/fionnlinux/python-projects) — small Python projects from learning to program
+- 🔨 [bash-toolkit](https://github.com/fionnlinux/bash-toolkit) — readable Bash scripts for Linux admin and automation
+- 🏠 [homelab-services](https://github.com/fionnlinux/homelab-services) — AdGuard Home and Ollama as rootless Podman Quadlets, with notes on what went wrong
 
 ## Find Me
 
