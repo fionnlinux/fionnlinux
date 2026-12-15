@@ -1,8 +1,8 @@
 # Hi, I'm Ciarán from fionnlinux.com
 
-I'm learning Linux, networking, security and open source for the fun of it, and writing it all up at fionnlinux.com. I use Fedora KDE on my laptop. Right now I'm learning to code, starting with Bash and Rust.
+I write fionnlinux.com, my personal tech blog and a free place to start learning technology. I use Fedora KDE on my laptop, and right now I'm learning to code, starting with Bash and Rust.
 
-Background in electrical installation and eight years in manufacturing.
+My day job is in a warehouse, where I mostly drive a forklift. Tech is my hobby.
 
 ## Certifications
 
@@ -10,12 +10,8 @@ Background in electrical installation and eight years in manufacturing.
 |--------|--------------|
 | ✅ Complete | CompTIA ITF+ |
 | ✅ Complete | CompTIA A+ |
-| 🔄 In progress | CompTIA Network+ (N10-009), retake planned |
-| 📋 Next | LPI Linux Essentials |
-| 📋 Planned | CompTIA Security+ |
-| 📋 Planned | Microsoft Azure Fundamentals (AZ-900) |
-| 📋 Planned | Microsoft Security, Compliance and Identity Fundamentals (SC-900) |
-| 📋 Planned | Red Hat RHCSA, then RHCE |
+| 🔄 In progress | CompTIA Network+ (N10-009) |
+| 📋 Next | LPI Linux Essentials or CompTIA Security+ (not decided yet) |
 
 ## What I Run
 
